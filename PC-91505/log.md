@@ -1,0 +1,11 @@
+# PC-91505 work log
+
+30 December 2026, UTC. AI-assisted work summary. A full redacted discovery trajectory is not attached.
+
+* **16:37 and 16:48–16:51.** Read the public question, its proposal, earlier one-copy results and the distinction between finite and regularized costs. Searched the issue index across all states using the number with and without zero padding and the phrases “Werner purification” and “two-copy Werner”. The direct search returned the proposal. Chose a perturbative obstruction around the one-copy minimizer.
+* **16:51–16:54.** Fixed the second-variation test before the calculation. Used the real Pauli product table to split the Hessian by exclusive OR. Included the local unitary directions as checks, a test against multiplication on computational basis vectors and trace constraints. Required every interval pivot to have strictly positive lower endpoint.
+* **16:54–16:59.** Two environment checks stopped before verification because the available Python version lacked a library integer square root and stored a standard module as a built-in. Replaced the square root with bisection and a checked integer bracket. The first completed run certified all pivots. Compared with the linked one-copy analysis for PC-90670.
+* **17:00–17:04.** Extended the core calculation to unused references using a smooth entropy minorant and a physical multiplier. A polynomial approximation of the second derivative controlled the remainder uniformly in dimension.
+* **17:03–17:08.** A second Codex context received the state and claim before seeing the derivation. It independently obtained the single-sided leakage kernel and a symmetry reduction of the core, then reviewed the proof, formulas, integer bounds and output. The reviewer did not independently execute the certificate. Compared the constraint with the hypotheses of local channel additivity. Repeated the verification with the exact distributed script. The complete JSON outputs agreed byte for byte.
+
+OpenAI Codex was used for the derivation, software, writing and same-family review. Public web search, GitHub queries, PDF reading and Python standard-library tools were used for source and file checks. Each completed certificate run used one CPU thread and took under four seconds. No external verifier or search over purifications was used.
