@@ -1,0 +1,39 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91441",
+  "models": [
+    "OpenAI GPT-6 family (exact revision and settings unverified)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-30T17:45:22Z",
+  "ended": "2026-12-30T18:01:16Z",
+  "events": 39,
+  "events_with_time": 39,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Scoped excerpts of two originally multi-topic Codex sessions. This is a partial discovery trajectory. Earlier screening, other problems, administration, packaging and posting steps are not fully included.",
+    "Only recorded tool events are exported. Human exchanges, instructions, private data, model internals, conversational messages and agent-to-agent messages are excluded. Some ideas first appeared outside the tool record.",
+    "Web searches retain their recorded actions only. The source item provides no corresponding results text. Long readings of third-party material and redundant readings of the manuscript are omitted or shortened. Exit codes and available selected output are kept.",
+    "Public event times use the original tool start and completion times in UTC. Shell launcher quoting has been decoded. Local path prefixes, workspace names and technical identifiers have been omitted or replaced with neutral labels. Call identifiers and agent labels are local to this record.",
+    "Sources identify the two selected streams, not the entire sessions. Each digest covers only the selected original tool items and their start and completion timestamps before redaction, serialized in source order as sorted-key compact UTF-8 JSON lines. These names are logical labels, not distributed files.",
+    "In two document-preparation commands only the proof normalization and verification excerpt and, in the last command, the contemporaneous record of the review are retained. The failed hash assertion and its correction are included. The review record is by the authoring agent, not a transcript of the reviewer's blind derivation.",
+    "The format checker uses second precision. Subsecond fractions are dropped after sorting by the recorded millisecond timestamps."
+  ],
+  "removed": {
+    "events_with_path_or_label_substitutions": 19
+  },
+  "sources": [
+    {
+      "file": "author-selected-items.jsonl",
+      "sha256": "47872ee3dfe6f47b6e62ae3eec61e40bfbfea51519e05c567586f5411f73f42c",
+      "records": 16
+    },
+    {
+      "file": "reviewer-selected-items.jsonl",
+      "sha256": "85fb085118e47a10cd52854679525147cfa926425c946aeb9469d69a9500876e",
+      "records": 4
+    }
+  ]
+}
