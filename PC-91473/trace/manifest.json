@@ -1,0 +1,41 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91473",
+  "models": [
+    "OpenAI GPT-6 family (exact revision and settings unverified)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-30T17:20:47Z",
+  "ended": "2026-12-30T17:37:17Z",
+  "events": 61,
+  "events_with_time": 61,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Scoped excerpts of two originally multi-topic Codex sessions. This is a partial discovery trajectory. Earlier screening, other problems, administration, packaging and posting steps are not fully included.",
+    "Only recorded tool events are exported. Human exchanges, instructions, private data, model internals, conversational messages and agent-to-agent messages are excluded. Some ideas first appeared outside the tool record.",
+    "Web searches retain their recorded actions only. The source item provides no corresponding results text. Long readings of third-party material and redundant readings of the manuscript are omitted or shortened. Exit codes and available selected output are kept.",
+    "Public event times use the original tool start and completion times in UTC. Shell launcher quoting has been decoded. Local path prefixes, workspace names and technical identifiers have been omitted or replaced with neutral labels. Call identifiers and agent labels are local to this record.",
+    "Sources identify the two selected streams, not the entire sessions. Each digest covers only the selected original tool items and their start and completion timestamps before redaction, serialized in source order as sorted-key compact UTF-8 JSON lines. These names are logical labels, not distributed files.",
+    "The fileChange calls record edits to one review note. The reviewer was given the claimed exponent and reported a preliminary heuristic check before reading the method. That account was written after opening the proposed method. The timing of this first check and every manuscript line seen cannot be verified from these tool records alone.",
+    "The format checker uses second precision. Subsecond fractions are dropped after sorting by the recorded millisecond timestamps.",
+    "The local filesystem listing in one command result is omitted for privacy. The review note includes an initial transcription error in a problem-file digest and the subsequent correction."
+  ],
+  "removed": {
+    "events_with_path_or_label_substitutions": 27,
+    "file_listings": 1
+  },
+  "sources": [
+    {
+      "file": "author-selected-items.jsonl",
+      "sha256": "812908fedae7c70ee295930b5984a8c020d34fa02b6cf8c5ff55ebdc091e5f23",
+      "records": 13
+    },
+    {
+      "file": "reviewer-selected-items.jsonl",
+      "sha256": "15fcd471bc6420aff27eae9696dc978c3a9e67a82ae941a1247bf56067473440",
+      "records": 18
+    }
+  ]
+}
